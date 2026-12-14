@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101719">
+  <meta name="description" content="A special birthday scenario for Adrianna.">
+  <title>Adrianna — The 22nd Scenario</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="background-glow"></div>
+  <div class="star-field" id="starField"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" id="homeButton">
+      <span class="brand-symbol">✦</span>
+      CONSTELLATION OF ADRIANNA
+    </a>
+    <div class="topbar-right">
+      <span class="system-status"><span class="status-dot"></span>ADDIEBADDIE</span>
+      <span class="version">VER. 22.0</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- INTRO -->
+    <section class="screen active" id="intro">
+      <div class="intro-content">
+        <div class="eyebrow">A SPECIAL SCENARIO HAS ARRIVED</div>
+        <div class="orbit">
+          <div class="orbit-ring"></div>
+          <div class="orbit-ring ring-two"></div>
+          <span class="orbit-star">✦</span>
+        </div>
+
+        <p class="small-label">THE UNIVERSE HAS SELECTED ITS PARTICIPANT</p>
+        <h1 class="hero-title">Adrianna<span class="title-period">.</span></h1>
+        <p class="hero-subtitle">The 22nd Scenario</p>
+
+        <p class="intro-description">
+          Somewhere between fiction and reality, a new story begins.
+          This time, the protagonist is you (ye, kau weh).
+        </p>
+
+        <div class="intro-meta">
+          <span>PARTICIPANT: ADRIANNA</span>
+          <span>AGE: 22</span>
+          <span>DIFFICULTY: UNDETERMINED</span>
+        </div>
+
+        <button class="primary-button" id="startButton">
+          <span>ENTER THE SCENARIO</span>
+          <span class="button-arrow">→</span>
+        </button>
+
+        <p class="tiny-note">TEKAN WEH ;)</p>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section class="screen" id="story">
+      <div class="story-container">
+        <div class="chapter-header">
+          <div>
+            <div class="eyebrow" id="chapterNumber">SCENARIO 01 / 06</div>
+            <div class="chapter-category" id="chapterCategory">INITIALIZATION</div>
+          </div>
+          <div class="chapter-counter" id="chapterCounter">01 — 06</div>
+        </div>
+
+        <div class="progress-track" id="progressTrack"></div>
+
+        <article class="chapter-content" id="chapterContent">
+          <p class="chapter-kicker" id="chapterKicker"></p>
+          <h2 class="chapter-title" id="chapterTitle"></h2>
+          <div class="chapter-description" id="chapterDescription"></div>
+
+          <div class="system-card" id="systemCard">
+            <div class="system-card-heading">
+              <span class="system-icon">✧</span>
+              <span>SYSTEM NOTIFICATION</span>
+              <span class="notification-live">LIVE</span>
+            </div>
+            <pre class="system-message" id="systemMessage"></pre>
+          </div>
+
+          <div id="extraContent"></div>
+        </article>
+
+        <nav class="chapter-navigation">
+          <button class="secondary-button" id="previousButton">← PREVIOUS</button>
+          <span class="navigation-hint">BACA LAJU LAJU WEH.</span>
+          <button class="primary-button next-button" id="nextButton">
+            CONTINUE <span>→</span>
+          </button>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ENDING -->
+    <section class="screen" id="ending">
+      <div class="ending-content">
+        <div class="eyebrow">SCENARIO COMPLETED</div>
+        <div class="ending-symbol">✧</div>
+        <h1 class="ending-title">Until the next<br><i>chapter.</i></h1>
+        <p class="ending-description">
+          The scenario may be over, but your story isn't :P
+          Some people remain part of our universe, no matter
+          how far apart the stars are (me n u).
+        </p>
+
+        <div class="ending-card">
+          <span class="small-label">FINAL SYSTEM MESSAGE</span>
+          <h2>Happy 22nd Birthday, Adrianna.</h2>
+          <p>A jack of all trades is a master of none, though oftentimes better than a master of one.</p>
+          <span class="ending-code">END OF SCENARIO / 22.0</span>
+        </div>
+
+        <button class="secondary-button restart-button" id="restartButton">
+          ↺ EXPERIENCE AGAIN
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>AN UNOFFICIAL RECORD OF ADRIANNA'S EXISTENCE</span>
+    <span>MADE WITH QUESTIONABLE AMOUNTS OF AFFECTION (BAYAR DENGAN CIOMAN) ✦</span>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
